@@ -1,0 +1,33 @@
+<section aria-label="预约信息输出区" id="booking" style="padding-top: 18px">
+<div class="wrap">
+<div class="section-head reveal">
+<div>
+<h2>预约信息（可复制）</h2>
+<p>你提交预约后，这里会生成一段规范文本；复制后可直接发给店员确认。</p>
+</div>
+</div>
+<div class="card reveal">
+<div class="title">
+<div aria-hidden="true" class="icon">
+<svg fill="none" viewbox="0 0 24 24">
+<path d="M7 4.8h10c1.1 0 2 .9 2 2v12.4c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2V6.8c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
+<path d="M8.8 8.4h6.4M8.8 11.6h6.4M8.8 14.8h4.2" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<h3>复制发送</h3>
+</div>
+<p style="margin-bottom: 10px; color: var(--muted2)">
+              说明：本页面不联网提交数据；仅在本地生成文本，保护隐私。
+            </p>
+<div class="field">
+<label for="output">预约文本</label>
+<textarea id="output" placeholder="填写并提交快速预约后，这里会出现文本" readonly=""></textarea>
+</div>
+<div class="hero-actions" style="margin-top: 12px">
+<button class="btn primary" id="copyBtn" type="button">复制文本</button>
+<button class="btn" id="clearOutputBtn" type="button">清空</button>
+</div>
+<div aria-live="polite" class="hint" id="copyHint"></div>
+</div>
+</div>
+</section>
